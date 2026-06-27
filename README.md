@@ -1,5 +1,16 @@
 # 💫 About Me:
-I am currently pursuing my Bachelor of Technology in Computer Science and Engineering at GIET University. I am aiming to build a strong career as a Data Analyst, where I can transform data into meaningful insights and support strategic decision-making.<br><br>Along with data analytics, I am also interested in working with cloud-based technologies and components, as they are crucial for modern data processing, storage, and scalable system design. I am continuously developing my technical skills to stay aligned with the latest industry requirements.<br><br>I am enthusiastic about applying my knowledge in real-world projects, gaining hands-on experience, and contributing to impactful data and cloud-driven solutions in the future.
+ B.Tech Computer Science student passionate about Salesforce, Cloud Computing, Artificial Intelligence, and Full-Stack Development.
+ 
+I have hands-on experience building solutions across the Salesforce ecosystem, AWS Cloud, AI/ML, and modern web technologies. My interests lie in leveraging technology to solve real-world problems, automate business processes, and create impactful user experiences.
+ 
+Through internships, certifications, and personal projects, I have worked with Salesforce Agentforce, AWS services (S3, Lambda, DynamoDB), Machine Learning, and full-stack development frameworks such as Next.js, React, Firebase, and FastAPI. I enjoy exploring emerging technologies and continuously expanding my technical expertise.
+ 
+Some of my notable projects include:
+ 🔹 AI-Powered Sales Coaching Agent using Salesforce Agentforce
+ 🔹 MockMate – AI Voice-Based Mock Interview Platform
+ 🔹 MindForge – AI-Powered Learning Assistant with RAG Architecture
+ 
+I am currently seeking opportunities to apply my skills in Salesforce, Software Development, Cloud Computing, and AI while contributing to innovative teams and challenging projects.
 
 
 ## 🌐 Socials:
